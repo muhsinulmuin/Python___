@@ -1,0 +1,16 @@
+# Compiled C/C++ binaries & object files
+*.exe
+*.o
+*.out
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE & OS metadata
+.idea/
+.vscode/
+desktop.ini
+Thumbs.db
+.DS_Store
